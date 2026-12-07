@@ -1,6 +1,6 @@
-function dbpath = getIAPS
-% dbpath = getIAPS
+function dbpath = getBase
+% dbpath = getBase
 
-    dbpath =  '//Users/danbang/Dropbox/ego/Matlab/ucl/fbri_dbs_econ/Scripts/UG_MSSM_HvsC/Repository/';
+    dbpath =  '/Users/danbang/Documents/GitHub/article-DA-5HT-UG-SNr';
 
 end
